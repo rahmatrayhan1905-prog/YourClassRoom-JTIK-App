@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "776006907569",
+    "project_id": "your-classroom-jtik",
+    "storage_bucket": "your-classroom-jtik.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776006907569:android:2b8c20cc43ce8d248f1490",
+        "android_client_info": {
+          "package_name": "com.ycr.yourclassroomjtik"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "776006907569-vl7aq8q4uda8j6smh4fgdom2eaqmei66.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ycr.yourclassroomjtik",
+            "certificate_hash": "90bd53cb31f7602302f378ba30422809e3107171"
+          }
+        },
+        {
+          "client_id": "776006907569-1vdvluflck6bj9a9nrpt0l22f37rn2ft.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzw2Z_RTo-s_xfR-uE3NL-KvlYDFqYClM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "776006907569-1vdvluflck6bj9a9nrpt0l22f37rn2ft.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
